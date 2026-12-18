@@ -1,0 +1,23 @@
+# secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+server/*.db
+server/backups/
+
+# ML outputs and datasets (too large for Git; the notebook downloads them)
+ml/data/
+ml/out*/
+
+# Android
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/.idea/
+*.iml
+*.jks
+*.keystore
