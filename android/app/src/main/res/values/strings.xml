@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Only the launcher name lives here. All screen texts are in ui/Texts.kt (Kyrgyz and Russian). -->
+    <string name="app_name">Өсүмдүк доктору</string>
+</resources>
